@@ -1,0 +1,4 @@
+capture,ipv4_frames,tcp,udp,icmp
+network-protocol-sample,89,0,87,2
+second-training-sample,529,529,0,0
+
